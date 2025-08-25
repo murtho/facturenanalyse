@@ -24,7 +24,7 @@ class TotaleOmzetController:
             self.__facturen_repo.insert(design_doc)
 
         # haal de totale omzet ui de view op
-        totale_omzet = self.__facturen_repo.totale_omzet_uitlezen() # TODO: call right function
+        totale_omzet = self.__facturen_repo.totale_omzet_uitlezen()
 
         afgeronde_totale_omzet = format(totale_omzet, '.2f')
 
