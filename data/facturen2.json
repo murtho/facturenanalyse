@@ -1,0 +1,147 @@
+{
+  "facturen": [
+    {
+      "factuurnummer": "2025-006",
+      "datum": "2025-08-06",
+      "klant": {
+        "klantnummer": 206,
+        "naam": "Marieke Bos",
+        "adres": "Bomenlaan 10",
+        "postcode": "3456XY",
+        "plaats": "Rotterdam"
+      },
+      "verkoper": {
+        "verkopernummer": 706,
+        "naam": "Kees Willems",
+        "email": "kees.willems@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P201",
+          "omschrijving": "Tablet 10 inch",
+          "aantal": 1,
+          "prijs_per_stuk": 299.0
+        },
+        {
+          "productnummer": "P202",
+          "omschrijving": "Stylus pen",
+          "aantal": 1,
+          "prijs_per_stuk": 29.95
+        }
+      ],
+      "totaalbedrag": 328.95
+    },
+    {
+      "factuurnummer": "2025-007",
+      "datum": "2025-08-07",
+      "klant": {
+        "klantnummer": 207,
+        "naam": "Henk Mulder",
+        "adres": "Dorpsstraat 45",
+        "postcode": "6789ZZ",
+        "plaats": "Leiden"
+      },
+      "verkoper": {
+        "verkopernummer": 707,
+        "naam": "Linda Kuipers",
+        "email": "linda.kuipers@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P203",
+          "omschrijving": "Smartphone",
+          "aantal": 1,
+          "prijs_per_stuk": 699.0
+        },
+        {
+          "productnummer": "P204",
+          "omschrijving": "Telefoonhoesje",
+          "aantal": 1,
+          "prijs_per_stuk": 19.95
+        }
+      ],
+      "totaalbedrag": 718.95
+    },
+    {
+      "factuurnummer": "2025-008",
+      "datum": "2025-08-08",
+      "klant": {
+        "klantnummer": 208,
+        "naam": "Eva Smid",
+        "adres": "Singel 22",
+        "postcode": "4567TT",
+        "plaats": "Delft"
+      },
+      "verkoper": {
+        "verkopernummer": 708,
+        "naam": "Robert Meijer",
+        "email": "robert.meijer@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P205",
+          "omschrijving": "Smartwatch",
+          "aantal": 2,
+          "prijs_per_stuk": 199.99
+        }
+      ],
+      "totaalbedrag": 399.98
+    },
+    {
+      "factuurnummer": "2025-009",
+      "datum": "2025-08-09",
+      "klant": {
+        "klantnummer": 209,
+        "naam": "Koen de Jong",
+        "adres": "Havenstraat 5",
+        "postcode": "1122BB",
+        "plaats": "Amsterdam"
+      },
+      "verkoper": {
+        "verkopernummer": 709,
+        "naam": "Sophie Hermans",
+        "email": "sophie.hermans@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P206",
+          "omschrijving": "Externe harde schijf 2TB",
+          "aantal": 1,
+          "prijs_per_stuk": 119.0
+        },
+        {
+          "productnummer": "P207",
+          "omschrijving": "USB Hub",
+          "aantal": 1,
+          "prijs_per_stuk": 24.95
+        }
+      ],
+      "totaalbedrag": 143.95
+    },
+    {
+      "factuurnummer": "2025-010",
+      "datum": "2025-08-10",
+      "klant": {
+        "klantnummer": 210,
+        "naam": "Julia Vermeer",
+        "adres": "Kade 3",
+        "postcode": "3344CC",
+        "plaats": "Groningen"
+      },
+      "verkoper": {
+        "verkopernummer": 710,
+        "naam": "Mark Jansen",
+        "email": "mark.jansen@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P208",
+          "omschrijving": "Router Wifi 6",
+          "aantal": 1,
+          "prijs_per_stuk": 179.95
+        }
+      ],
+      "totaalbedrag": 179.95
+    }
+  ]
+}

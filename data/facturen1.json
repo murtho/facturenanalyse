@@ -1,0 +1,153 @@
+{
+  "facturen": [
+    {
+      "factuurnummer": "2025-001",
+      "datum": "2025-08-01",
+      "klant": {
+        "klantnummer": 201,
+        "naam": "Bart Janssen",
+        "adres": "Schoolstraat 24",
+        "postcode": "3436AB",
+        "plaats": "Driebergen"
+      },
+      "verkoper": {
+        "verkopernummer": 701,
+        "naam": "Anna de Vries",
+        "email": "anna.devries@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P101",
+          "omschrijving": "Laptop 15 inch",
+          "aantal": 1,
+          "prijs_per_stuk": 899.99
+        },
+        {
+          "productnummer": "P102",
+          "omschrijving": "Draadloze muis",
+          "aantal": 2,
+          "prijs_per_stuk": 24.95
+        }
+      ],
+      "totaalbedrag": 949.89
+    },
+    {
+      "factuurnummer": "2025-002",
+      "datum": "2025-08-02",
+      "klant": {
+        "klantnummer": 202,
+        "naam": "Frank Stevens",
+        "adres": "Plein 1",
+        "postcode": "1111AA",
+        "plaats": "Nijmegen"
+      },
+      "verkoper": {
+        "verkopernummer": 702,
+        "naam": "Jeroen Smits",
+        "email": "jeroen.smits@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P103",
+          "omschrijving": "Monitor 27 inch",
+          "aantal": 2,
+          "prijs_per_stuk": 199.5
+        },
+        {
+          "productnummer": "P104",
+          "omschrijving": "USB-C kabel",
+          "aantal": 3,
+          "prijs_per_stuk": 9.95
+        }
+      ],
+      "totaalbedrag": 628.85
+    },
+    {
+      "factuurnummer": "2025-003",
+      "datum": "2025-08-03",
+      "klant": {
+        "klantnummer": 203,
+        "naam": "Sanne Jansen",
+        "adres": "Lindelaan 7",
+        "postcode": "1234AB",
+        "plaats": "Amersfoort"
+      },
+      "verkoper": {
+        "verkopernummer": 703,
+        "naam": "Peter de Groot",
+        "email": "peter.groot@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P105",
+          "omschrijving": "Koptelefoon Bluetooth",
+          "aantal": 1,
+          "prijs_per_stuk": 149.99
+        },
+        {
+          "productnummer": "P106",
+          "omschrijving": "Webcam HD",
+          "aantal": 1,
+          "prijs_per_stuk": 89.95
+        }
+      ],
+      "totaalbedrag": 239.94
+    },
+    {
+      "factuurnummer": "2025-004",
+      "datum": "2025-08-04",
+      "klant": {
+        "klantnummer": 204,
+        "naam": "Lisa van Dijk",
+        "adres": "Kerkstraat 88",
+        "postcode": "5678CD",
+        "plaats": "Utrecht"
+      },
+      "verkoper": {
+        "verkopernummer": 704,
+        "naam": "Martijn Bakker",
+        "email": "martijn.bakker@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P107",
+          "omschrijving": "Toetsenbord mechanisch",
+          "aantal": 1,
+          "prijs_per_stuk": 119.95
+        }
+      ],
+      "totaalbedrag": 119.95
+    },
+    {
+      "factuurnummer": "2025-005",
+      "datum": "2025-08-05",
+      "klant": {
+        "klantnummer": 205,
+        "naam": "Tom Peters",
+        "adres": "Stationsweg 12",
+        "postcode": "8900ZX",
+        "plaats": "Zwolle"
+      },
+      "verkoper": {
+        "verkopernummer": 705,
+        "naam": "Evelien Vos",
+        "email": "evelien.vos@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P108",
+          "omschrijving": "Printer laser",
+          "aantal": 1,
+          "prijs_per_stuk": 229.99
+        },
+        {
+          "productnummer": "P109",
+          "omschrijving": "Inktpatroon set",
+          "aantal": 2,
+          "prijs_per_stuk": 45.0
+        }
+      ],
+      "totaalbedrag": 319.99
+    }
+  ]
+}

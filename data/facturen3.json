@@ -1,0 +1,147 @@
+{
+  "facturen": [
+    {
+      "factuurnummer": "2025-011",
+      "datum": "2025-08-11",
+      "klant": {
+        "klantnummer": 211,
+        "naam": "Niels van Dam",
+        "adres": "Parklaan 12",
+        "postcode": "2233DD",
+        "plaats": "Haarlem"
+      },
+      "verkoper": {
+        "verkopernummer": 711,
+        "naam": "Tessa de Boer",
+        "email": "tessa.deboer@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P301",
+          "omschrijving": "Projector Full HD",
+          "aantal": 1,
+          "prijs_per_stuk": 499.0
+        }
+      ],
+      "totaalbedrag": 499.0
+    },
+    {
+      "factuurnummer": "2025-012",
+      "datum": "2025-08-12",
+      "klant": {
+        "klantnummer": 212,
+        "naam": "Iris Groen",
+        "adres": "Bloemstraat 18",
+        "postcode": "4455EE",
+        "plaats": "Eindhoven"
+      },
+      "verkoper": {
+        "verkopernummer": 712,
+        "naam": "Bas Peters",
+        "email": "bas.peters@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P302",
+          "omschrijving": "Game console",
+          "aantal": 1,
+          "prijs_per_stuk": 499.99
+        },
+        {
+          "productnummer": "P303",
+          "omschrijving": "Extra controller",
+          "aantal": 2,
+          "prijs_per_stuk": 59.99
+        }
+      ],
+      "totaalbedrag": 619.97
+    },
+    {
+      "factuurnummer": "2025-013",
+      "datum": "2025-08-13",
+      "klant": {
+        "klantnummer": 213,
+        "naam": "Pieter Kok",
+        "adres": "Damstraat 44",
+        "postcode": "6677FF",
+        "plaats": "Tilburg"
+      },
+      "verkoper": {
+        "verkopernummer": 713,
+        "naam": "Claudia Visser",
+        "email": "claudia.visser@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P304",
+          "omschrijving": "VR-bril",
+          "aantal": 1,
+          "prijs_per_stuk": 399.0
+        }
+      ],
+      "totaalbedrag": 399.0
+    },
+    {
+      "factuurnummer": "2025-014",
+      "datum": "2025-08-14",
+      "klant": {
+        "klantnummer": 214,
+        "naam": "Sander Kuijt",
+        "adres": "Marktplein 6",
+        "postcode": "7788GG",
+        "plaats": "Arnhem"
+      },
+      "verkoper": {
+        "verkopernummer": 714,
+        "naam": "Anouk Maas",
+        "email": "anouk.maas@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P305",
+          "omschrijving": "Laptop 13 inch",
+          "aantal": 1,
+          "prijs_per_stuk": 1099.0
+        },
+        {
+          "productnummer": "P306",
+          "omschrijving": "Laptop sleeve",
+          "aantal": 1,
+          "prijs_per_stuk": 39.95
+        }
+      ],
+      "totaalbedrag": 1138.95
+    },
+    {
+      "factuurnummer": "2025-015",
+      "datum": "2025-08-15",
+      "klant": {
+        "klantnummer": 215,
+        "naam": "Femke Smit",
+        "adres": "Waterweg 9",
+        "postcode": "8899HH",
+        "plaats": "Maastricht"
+      },
+      "verkoper": {
+        "verkopernummer": 715,
+        "naam": "David Brouwer",
+        "email": "david.brouwer@bedrijf.nl"
+      },
+      "producten": [
+        {
+          "productnummer": "P307",
+          "omschrijving": "E-reader",
+          "aantal": 1,
+          "prijs_per_stuk": 159.95
+        },
+        {
+          "productnummer": "P308",
+          "omschrijving": "Beschermhoes e-reader",
+          "aantal": 1,
+          "prijs_per_stuk": 24.95
+        }
+      ],
+      "totaalbedrag": 184.9
+    }
+  ]
+}
